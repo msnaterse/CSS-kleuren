@@ -1,0 +1,112 @@
+header {
+background-color: green;
+}
+
+footer {
+background-color: SeaGreen; 
+}
+
+table {
+  border: 5px solid DarkCyan;
+}
+
+  th, td {
+    border: 1px solid DarkCyan; 
+    padding: 8px; 
+  }
+
+#c0_1 {
+background-color: Firebrick;
+}
+
+#c0_2 {
+background-color: Gold;
+}
+
+#c0_3 {
+background-color: DarkGreen;
+}
+
+#c0_4 {
+background-color: DarkCyan;
+}
+
+#c1_1 {
+background-color: Crimson;
+}
+
+#c1_2 {
+background-color: Orange;
+}
+
+#c1_3 {
+background-color: OliveDrab;
+}
+
+#c1_4 {
+background-color: DarkTurquoise;
+}
+
+#c2_1 {
+background-color: Salmon;
+}
+
+#c2_2 {
+background-color: Sandybrown;
+}
+
+#c2_3 {
+background-color: LimeGreen;
+}
+
+#c2_4 {
+background-color: MediumTurquoise;
+}
+
+#c3_1 {
+background-color: LightSalmon;
+}
+
+#c3_2 {
+background-color: LightYellow;
+}
+
+#c3_3 {
+background-color: MediumAquamarine;
+}
+
+#c3_4 {
+background-color: PaleTurquoise;
+}
+
+#c0_1 p {
+background-color: mistyrose
+}
+
+#c0_3 p {
+background-color: Linen;
+}
+
+#c1_1 p {
+background-color: Seashell;
+}
+
+#c1_3 p {
+background-color: FloralWhite;
+}
+
+#c2_1 p {
+background-color: Azure;
+}
+
+#c2_3 p {
+background-color: AliceBlue;
+}
+
+#c3_1 p {
+background-color: MintCream;
+}
+
+#c3_3 p {
+background-color:whitesmoke
+}
